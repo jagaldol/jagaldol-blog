@@ -14,3 +14,7 @@ gem "jekyll-linkpreview", group: :jekyll_plugins
 gem "minimal-mistakes-jekyll"
 gem 'wdm', '>= 0.1.0' if Gem.win_platform?
 gem "webrick"
+
+# Keep link previews compatible with patched URL parsing and compression libraries.
+gem "addressable", ">= 2.10.0"
+gem "zlib", ">= 3.0.1"
